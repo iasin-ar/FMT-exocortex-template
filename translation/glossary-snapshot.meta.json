@@ -1,20 +1,29 @@
 {
   "allowlist_sha256": "a5ff2f9824ae0ad7c4dc31946c8732d538e3ae3f7854b9d34a8df5dd12707a33",
-  "as_of": "2026-11-10T09:57:42.792Z",
+  "as_of": "2026-11-12T02:18:44.076Z",
+  "conflict_local": [
+    {
+      "code": "DP.ROLE.120",
+      "term_en_graph": "Release Issuer",
+      "term_en_local": "Release Owner",
+      "term_ru": "Выпускающий"
+    }
+  ],
   "excluded": {
+    "conflict-local": 1,
     "domain": 261,
     "equals-code": 317,
-    "level": 3391,
-    "not-publishable": 1420,
+    "level": 3429,
+    "not-publishable": 1421,
     "too-long": 16
   },
   "graph_stats": {
-    "visible_concepts": 6434,
-    "visible_publishable": 3550
+    "visible_concepts": 6510,
+    "visible_publishable": 3587
   },
-  "included": 1029,
-  "input_rows": 6434,
-  "output_sha256": "e965ce7439cca016fdc4ad6619678e80432c25542b40b72c917169a2034d7140",
+  "included": 1065,
+  "input_rows": 6510,
+  "output_sha256": "6eb6f4a1a47ec9107050687255b58346a0f95e49b0d5e5e5d9023e07e541de4b",
   "rules_version": "name-en-publishable/1",
   "schema": "glossary-snapshot/1"
 }
